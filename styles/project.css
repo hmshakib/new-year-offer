@@ -1,0 +1,309 @@
+.work-sans-<uniquifier> {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+body{
+    gap: 120px;
+    font-family: work sans;
+}
+/* shared css*/
+.contant-margin{
+    margin: 120px 140px;
+    margin-top: 120px;
+}
+.tex-color-red{
+    color: #FF0000;
+}
+.holiday-des {
+    font-weight: 500;
+    font-size: 20px;
+    color: #070211;
+    opacity: 60%;
+}
+/* banner */
+.banner{
+    background-image:
+    linear-gradient(180deg,rgb(0, 0, 0)-19%,rgba(177, 177, 172, 0.116)100% ),
+    url("/images/Banner Image.png");
+    background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    max-width: 1320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner-container{
+    width: 632px;
+    height: 246px;
+}
+.banner-title{
+    text-align: center;
+    font-size: larger;
+    color: aliceblue;
+    font-weight: 400;
+    font-size: 32px;
+}
+.banner-annousment{
+    text-align: center;
+    color: aliceblue;
+    font-weight: 900;
+    font-size: 72px;
+}
+ /* discount */
+.discount-banner{
+    display: flex;
+    justify-content: center;
+}
+.discount{
+    font-weight: bold;
+    font-size: 88px;
+    text-align: center;
+}
+.discount-title{
+    text-align: center;
+    font-weight: 500;
+    font-size: 24px;
+}
+.discount-subtitle{
+    text-align: center;
+    font-weight: bold;
+    font-size: 48px;
+}
+/* welcome */
+.wc-banner{
+    display: flex;
+    border-radius: 16px;
+    background-image:linear-gradient(90DEG,#070211 0%,#07070700 100%),url(/images/Vectorrr.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    max-width: 1320px;
+}
+.wc-container{
+    padding: 136px 36px 136px 126px;
+}
+.wc-title{
+    text-align: left;
+    width: 642px;
+    /* height: 176px; */
+    font-size: 64px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+    gap: 24PX;
+}
+.wc-subtitle{
+      width: 697px;
+      height: 60px;
+      font-size: 28;
+      font-weight: 400;
+      opacity: 80%;
+      color: #FFFF;
+}
+.wc-button{
+    margin-left: 28px;
+    background-color: transparent;
+    color: #FFFF;
+    border: none;
+    cursor: pointer;
+    .wc-button:hover{
+        background-color: #FFFFFF;
+        color: #FF0000;
+        text-decoration: underline;
+    }
+}
+.wc-img{
+    width: 320PX;
+    height: 465PX;
+    margin: auto ;
+}
+
+/* deadline */
+.deadline {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 480px;
+    width: 1320px;
+    overflow: hidden;
+    border-radius: 15px;
+   
+    
+}
+.bg-layer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(-180deg, rgba(255, 0, 0, 1) 0%, rgba(255, 0, 0, 0) 100%);
+    opacity: .1;
+    z-index: 1 ;
+}
+.deadline-container{
+    display: flex;
+    display: block;
+    justify-content: center;
+   
+}
+.deadline-text{
+    text-align: center;
+    font-weight: 600;
+    font-size: 32px;
+}
+/* anausment */
+.anausment{
+    max-width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: antiquewhite; */
+    gap: 30px;
+    align-items: center;
+}
+.offer-left{
+    max-width: 393px;
+}
+.a-title{
+    color: #FF0000;
+    font-weight: 500;
+    font-size: 24px;
+}
+.a-subtitle{
+    font-weight: 900;
+    font-size: 48px;
+}
+.a-des{
+    color: #070211;
+    font-weight: 400;
+    font-size: 20px;
+    opacity: 60%;
+}
+.offer-circle{
+    margin: 30px auto;
+    height: 463px;
+    width: 463px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.offer-right{
+    color: red;
+    font-size: 58px;
+    font-weight: 126;
+}
+.offer-right img{
+    margin-top: 100px;
+}
+/* holiday discount */
+.holiday-discount{
+    max-width: 1320px;
+    max-height: 986px;}
+    /* background-color: #eeacac50; */
+    
+ 
+.holiday-text{
+    text-align: center;
+    margin: 0px 126px;
+    
+    ;
+    /* background-color: #fff; */
+}
+
+.holiday-text h6{
+    font-weight: 500;
+    font-size: 24px;
+}
+.holiday-text h1{
+    font-size: 72px;
+    font-weight: 900;
+}
+.holidays{
+    color: #FF0000;
+}
+.holiday-bg{
+    background-image: url(/images/Rectangle\ 2.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.parsentage{
+    margin-bottom: 228px;
+}
+/* product-cart */
+.gift-title{
+    color: red;
+    font-weight: 500;
+    font-size: 24px;
+}
+.gift-subtitle{
+    font-weight: 900;
+    font-size: 48px;
+}
+.gift-images{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20 px;
+}
+/* subcribtions */
+.subscription{
+    background-color: #ff00000e;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 616px;
+    
+}
+.sub-text{
+    text-align: center;
+}
+.sub-text h1{
+    font-weight: 900;
+    font-size: 48px;
+}
+.submit-box{
+    display: flex;
+    background-color: #FFFFFF;
+    border-radius: 40px;
+     overflow: hidden;
+  
+}
+.submit-box input{
+    float: 1;
+    padding: 0 35px;
+    border: none;
+}
+.submit-box button{
+    border: none;
+    font-weight: 700;
+    font-size: 20px;
+    background: #FF0000;
+    color: #FFFFFF;
+    padding: 10px 35px;
+}
+/* footer */
+footer{
+    background: #000;
+    align-items: center;
+    height: 609px;
+}
+.address-cart{
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+footer hr{
+    color: #FFFFFF;
+}
